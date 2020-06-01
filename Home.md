@@ -1,1 +1,1 @@
-Welcome to the schema_org wiki!
+Welcome to the schema_org test!
